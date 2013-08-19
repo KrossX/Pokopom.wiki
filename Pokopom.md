@@ -16,22 +16,22 @@ To use it, simply download the zip file from the [Downloads](http://code.google.
 * Supports [rumble](https://en.wikipedia.org/wiki/Haptic_technology) with a nice custom curve: [Rumble Curve Graph](http://i.imgur.com/CJ0ur.png).
 * Scroll Lock key as analog LED.
 * Pseudo "pressure" for a smooth transition between off and fully pressed.
-* [Pokopom_Controls#Playstation Control Mapping]
+* [Control Scheme](https://github.com/KrossX/Pokopom/wiki/Control-Scheme#playstation)
 
 ### Dreamcast
 * Emulates a [Dreamcast Controller](http://en.wikipedia.org/wiki/Gamepad#Dreamcast).
 * Emulates the [PuruPuru Pack](http://en.wikipedia.org/wiki/Dreamcast_accessories#Controller_and_Rumble_Pack) addon for rumble.
-* [Pokopom_Controls#Dreamcast Control Mapping]
+* [Control Scheme](https://github.com/KrossX/Pokopom/wiki/Control-Scheme#dreamcast)
 
 ### Nintendo 64
 * Emulates a [N64 Controller](http://en.wikipedia.org/wiki/Nintendo_64_controller).
 * Emulates the [Rumble Pak](http://en.wikipedia.org/wiki/Rumble_Pak#Nintendo_64) (default) and the [Controller Pak](http://en.wikipedia.org/wiki/Controller_Pak#Controller_Pak).
 * The controller pak files will be saved in the **MemPaks** directory.
-* [Pokopom_Controls#Nintendo_64 Control Mapping]
+* [Control Scheme](https://github.com/KrossX/Pokopom/wiki/Control-Scheme#nintendo-64)
 	
 ### NAOMI
 * Emulates NOMI input for nullDC.
-* [Pokopom_Controls#NAOMI Control Mapping]
+* [Control Scheme](https://github.com/KrossX/Pokopom/wiki/Control-Scheme#naomi)
 
 
 ## Settings
