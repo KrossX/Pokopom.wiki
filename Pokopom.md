@@ -3,9 +3,23 @@
 
 A XInput input plugin for PSX emulators, [PCSX2](http://pcsx2.net/), [nullDC 1.0.4](http://code.google.com/p/nulldc/), [Chankast 0.25](http://www.chanka.org/) and many N64 emulators.
 
-## Usage
+## Getting Started
 
-To use it, simply download the zip file from the [Downloads](http://code.google.com/p/magical-tools/downloads/list) section and place the *dll* file it contains in the plugins folder of the emulator. Some emulators do not support input plugins like ePSXe. However, this emulator in particular can be made to support input plugins by using Shalma's [Shark](http://forums.ngemu.com/showthread.php?t=142361) tool.
+If you're on Windows, you can simply download a zip file containing pre-compiled binaries from the [Downloads](http://code.google.com/p/magical-tools/downloads/list) section. Unzip and place the *DLL* file it contains into the plugins folder of the emulator. Note that some emulators do not support input plugins like ePSXe. However, this emulator in particular can be made to support input plugins by using Shalma's [Shark](http://forums.ngemu.com/showthread.php?t=142361) tool.
+
+### Building from Source
+
+To build the project from source, make sure at least CMake version 3.5 is installed on your system. Then, clone the repository and create a **build** directory:
+
+`git clone https://github.com/KrossX/Pokopom && cd Pokopom && mkdir build`
+
+Switch to the **build** directory and generate the project files using CMake:
+
+`cd build && cmake ..`
+
+If you're on Windows and using Visual Studio, a Visual Studio solution file will be created in the **build** directory. Open this solution with Visual Studio and click `Build->Build Solution`. Copy the created **padPokopom.dll** file from the **Debug** folder to the plugins folder of the emulator.
+
+If you're using Linux, simply type `make` and copy the **libpadPokopom.so** file to the plugins folder of the emulator.
 
 ## Features
 
