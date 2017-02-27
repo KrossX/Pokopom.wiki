@@ -47,6 +47,12 @@ If you're using Linux, simply type `make` and copy the **libpadPokopom.so** file
 * Emulates NOMI input for nullDC.
 * [Control Scheme](https://github.com/KrossX/Pokopom/wiki/Control-Scheme#naomi)
 
+## Limitations
+
+### Linux
+
+* Only Xbox 360 controllers are currently supported.
+* Plugin configuration is handled by a .ini file created on the first run, rather than a GUI as in Windows.
 
 ## Settings
 
