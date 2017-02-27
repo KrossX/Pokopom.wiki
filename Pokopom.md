@@ -9,7 +9,9 @@ If you're on Windows, you can simply download a zip file containing pre-compiled
 
 ### Building from Source
 
-To build the project from source, make sure at least CMake version 3.5 is installed on your system. Then, clone the repository and create a **build** directory:
+If you're using Visual Studio and don't want to bother with CMake, you can simply clone the repository and build the Visual Studio solution included in the repository root.
+
+To build the project from source using CMake, make sure at least CMake version 3.5 is installed on your system. Then, clone the repository and create a **build** directory:
 
 `git clone https://github.com/KrossX/Pokopom && cd Pokopom && mkdir build`
 
