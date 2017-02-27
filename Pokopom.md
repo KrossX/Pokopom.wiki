@@ -5,7 +5,7 @@ A XInput input plugin for PSX emulators, [PCSX2](http://pcsx2.net/), [nullDC 1.0
 
 ## Getting Started
 
-If you're on Windows, you can simply download a zip file containing pre-compiled binaries from the [Downloads](http://code.google.com/p/magical-tools/downloads/list) section. Unzip and place the *DLL* file it contains into the plugins folder of the emulator. Note that some emulators do not support input plugins like ePSXe. However, this emulator in particular can be made to support input plugins by using Shalma's [Shark](http://forums.ngemu.com/showthread.php?t=142361) tool.
+If you're on Windows, you can simply download a zip file containing pre-compiled binaries from the [Downloads](http://code.google.com/p/magical-tools/downloads/list) section. Unzip and place the *DLL* file it contains into the plugins folder of the emulator. Note that some emulators do not support input plugins, such as ePSXe. However, this emulator in particular can be made to support input plugins by using Shalma's [Shark](http://forums.ngemu.com/showthread.php?t=142361) tool.
 
 ### Building from Source
 
